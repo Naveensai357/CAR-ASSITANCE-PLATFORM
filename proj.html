@@ -1,0 +1,502 @@
+HTML:
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
+    <title>PACK YOUR BAGS WEBSITE</title>
+    
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+
+    <link rel = "stylesheet" href="project.css">
+
+
+  </head>
+  <body>
+    <header>
+      <div id="menu-bar" class="fas fa-bars"></div>
+      <centre><a href="" class="logo"><span><i class="fas fa-suitcase-rolling"></i> PACK</span> YOUR BAGS</a><nav class="navbar"></centre>
+      <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#book">book</a>
+        <a href="#packages">packages</a>
+        <a href="#services">services</a>
+        <a href="#gallery">gallery</a>
+        <a href="#review">review</a>
+        <a href="#contact">contact</a>
+        <div class="icons">
+          <i class="fas fa-search" id="search-btn"></i>
+          <i class="fas fa-user" id="login-btn"></i>
+        </div>
+      </nav>
+
+      
+      <form action="" class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here...">
+        <label for="search-bar" class="fas fa-search"></label>
+
+      </form>
+
+
+      
+
+    </header>
+
+    <div class="login-form-container">
+
+      <i class="fas fa-time" id="form-close"></i>
+      <form action="">
+        <input type="email" class="box" placeholder="enter your email">
+        <input type="password" class="box" placeholder="enter your password">
+        <input type="submit" value="login now" class="btn">
+        <input type="checkbox" id="remember">
+        <label for="remember">remember me</label>
+        <p>forget password?<a href="#">click here</a></p>
+        <p>don't have and account?<a href ="#">register now</a></p>
+        
+        
+      </form>
+    </div>
+
+    <!--home section starts-->
+    <section class="home" id="home">
+
+      <div class="content">
+        <br>
+        <br>
+        <h3>adventure is worth while</h3>
+        <p>discover new places with us,adventure awaits</p>
+        <a href="#" class="btn">discover more</a>
+      </div>
+      
+      <div class="controls">
+        <span class="vid-btn active" data-src="videos/1.mp4"></span>
+        <span class="vid-btn" data-src="videos/2.mp4"></span>
+        <span class="vid-btn" data-src="videos/3.mp4"></span>
+        <span class="vid-btn" data-src="videos/4.mp4"></span>
+        <span class="vid-btn" data-src="videos/5.mp4"></span>
+      </div>
+
+      
+      <div class="video-container">
+       <video src="" id="video-slider" loop autoplay muted></video>
+      </div>
+    </section>
+    <!--home section ends-->
+
+    <!--book section starts-->
+    
+    <section class="book" id="book">
+
+      <h1 class="heading">
+        <span>b</span>
+        <span>o</span>
+        <span>o</span>
+        <span>k</span>
+        <span class="space"></span>
+        <span>n</span>
+        <span>o</span>
+        <span>w</span>
+      </h1>
+
+      <div class="row">
+        <div class="image">
+        <img src="Book now side photo.jpg" alt="book now side photo" class="exclude-resize">
+      </div>
+      
+
+      <form action="">
+        <div class="inputbox">
+          <h3>where to</h3>
+          <input type="text" placeholder="place name">
+        </div>
+
+        <div class="inputbox">
+          <h3>how many</h3>
+          <input type="number" placeholder="no of guests">
+        </div>
+
+        <div class="inputbox">
+          <h3>arrivals</h3>
+          <input type="date">
+        </div>
+
+        <div class="inputbox">
+          <h3>leaving</h3>
+          <input type="date">
+        </div>
+        <input type="submit" class="btn" value="book now">
+    </form>
+    </section>
+    <!-- book section ends-->
+    <!-- packages section starts-->
+    <section class="packages" id="packages">
+      <h1 class="heading">
+        <span>p</span>
+        <span>a</span>
+        <span>c</span>
+        <span>k</span>
+        <span>a</span>
+        <span>g</span>
+        <span>e</span>
+        <span>s</span>
+      </h1>
+
+      <div class="box-container">
+
+        <div class="box">
+          <img src="mumbai gate.jpg" alt="image of mumbai gate">
+          <div class="content">
+            <h3><i class="fas fa-map-marker-alt"></i>MUMBAI</h3>
+            <p>Mumbai, the vibrant capital of Maharashtra, India, entices tourists with its iconic Gateway of India, bustling Marine Drive, and rich cultural heritage, making it a must-visit destination for history, art, and beach enthusiasts </p>
+              <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+             </div>
+             <div class="price">₹20,000<span>35,000</span></div>
+             <a href="#" class="btn">book now</a>
+         </div>
+        </div>
+
+        <div class="box">
+          <img src="Tajmahal.avif" alt="Tajmahal">
+          <div class="content">
+            <h3><i class="fas fa-map-marker-alt"></i>AGRA</h3>
+            <p>Agra, the enchanting city in Uttar Pradesh, India, beckons travelers from around the world to marvel at the majestic Taj Mahal, a UNESCO World Heritage Site and an epitome of love, amidst its other historical gems like Agra Fort and Fatehpur Sikri. </p>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+             </div>
+             <div class="price">₹15,000<span>20,000</span></div>
+             <a href="#" class="btn">book now</a>
+         </div>
+        </div>
+
+        <div class="box">
+          <img src="red fort.jpg" alt="red fort">
+          <div class="content">
+            <h3><i class="fas fa-map-marker-alt"></i>Delhi</h3>
+            <p>Delhi, India's bustling capital, captivates visitors with a blend of ancient landmarks like the Red Fort and Qutub Minar, along with modern attractions, vibrant markets, and diverse cultural experiences. </p>
+              <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+             </div>
+             <div class="price">₹10,000<span>15,000</span></div>
+             <a href="#" class="btn">book now</a>
+         </div>
+        </div>
+
+ 
+        <div class="box">
+          <img src="konark-sun-temple-1.jpg" alt="konark sun temple">
+          <div class="content">
+            <h3><i class="fas fa-map-marker-alt"></i>orissa</h3>
+            <p>Odisha (formerly Orissa), located on the eastern coast of India, allures tourists with its pristine beaches, ancient temples like the Konark Sun Temple, vibrant tribal culture, and diverse wildlife sanctuaries.</p>
+              <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+             </div>
+             <div class="price">₹30,000<span>50,000</span></div>
+             <a href="#" class="btn">book now</a>
+         </div>
+        </div>
+
+        <div class="box">
+          <img src="munnar.jpg" alt="">
+          <div class="content">
+            <h3><i class="fas fa-map-marker-alt"></i>kerala</h3>
+            <p>Kerala, "God's Own Country" in India, enchants travelers with its serene backwaters, lush green landscapes, stunning hill stations, and rich cultural heritage, making it a blissful paradise for nature lovers and relaxation seekers.</p>
+              <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+             </div>
+             <div class="price">₹7,500<span>20,000</span></div>
+             <a href="#" class="btn">book now</a>
+         </div>
+        </div>
+
+
+      </div>
+
+    </section> 
+    <!-- packages section ends-->
+
+    <!-- services section starts-->
+
+    <section class="services" id="services">
+
+      <h1 class="heading">
+        <span>s</span>
+        <span>e</span>
+        <span>r</span>
+        <span>v</span>
+        <span>i</span>
+        <span>c</span>
+        <span>e</span>
+        <span>s</span>
+      </h1>
+
+      <div class="box-container">
+
+        <div class="box">
+          <i class="fas fa-hotel"></i>
+          <h3>affordable hotels</h3>
+          <p>Welcome to our selection of affordable hotels, where comfort meets budget-friendly prices! Enjoy a pleasant stay without breaking the bank, as our carefully curated options offer a seamless blend of convenience and value. Book now and embark on a memorable journey with peace of mind and a light pocket</p>
+        </div>
+        <div class="box">
+          <i class="fas fa-utensils"></i>
+          <h3>food and drinks</h3>
+          <p>Savor the culinary delights of our destination with a tantalizing array of food and drinks. From traditional flavors to international cuisines, our vibrant food scene caters to every palate. Treat yourself to unforgettable gastronomic experiences that will leave you craving for more.</p>
+        </div>
+        <div class="box">
+          <i class="fas fa-bullhorn"></i>
+          <h3>safety guide</h3>
+          <p>Your safety is our top priority! Explore our comprehensive safety guide, designed to ensure a worry-free and secure journey. From travel tips to emergency contacts, we've got you covered, so you can focus on making unforgettable memories with peace of mind. Happy travels!</p>
+        </div>
+        <div class="box">
+          <i class="fas fa-globe-asia"></i>
+          <h3>around the world</h3>
+          <p>Embark on an extraordinary global adventure with our "Around the World" tours. Discover diverse cultures, breathtaking landscapes, and iconic landmarks across continents. Let your wanderlust take flight as we curate unforgettable experiences that will leave you in awe of our beautiful planet.</p>
+        </div>
+        <div class="box">
+          <i class="fas fa-plane"></i>
+          <h3>fastest travel</h3>
+          <p>Experience the thrill of the fastest travel options available, designed to get you to your dream destinations in record time. From high-speed trains and rapid air connections to cutting-edge technologies, our fastest travel options ensure you spend less time in transit and more time exploring the world's wonders. Embrace efficiency and embark on an unforgettable journey like never before.</p>
+        </div>
+        <div class="box">
+          <i class="fas fa-hiking"></i>
+          <h3>adventures</h3>
+          <p>Unleash your inner adventurer with our thrilling selection of experiences. Whether you seek adrenaline-pumping activities like bungee jumping and skydiving or crave immersive encounters with nature through hiking and wildlife safaris, we have the perfect adventures for you. Get ready to create lifelong memories and push your boundaries as you embark on a journey of excitement and exploration.</p>
+        </div>
+        
+   </div>
+ </section>
+<!-- services section ends-->
+
+<!-- gallery section starts-->
+
+<section class="gallery" id="gallery">
+
+<h1 class="heading">
+  <span>g</span>
+  <span>a</span>
+  <span>l</span>
+  <span>l</span>
+  <span>e</span>
+  <span>r</span>
+  <span>y</span>
+</h1>
+
+<div class="box-container">
+
+  <div class="box">
+    <img src="amazing place1.jpg" alt="">
+    <div class="content">
+      <h3>Paris</h3>
+      <p>Experience the magic of Paris, the City of Love, with its iconic landmarks, rich history, and exquisite cuisine. Fall in love with the Eiffel Tower, Louvre Museum, and charming streets, making Paris an unforgettable destination for every traveler.</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+  <div class="box">
+    <img src="amaging place 2.jpg" alt="">
+    <div class="content">
+      <h3>Machu Picchu</h3>
+      <p>Discover the ancient wonder of Machu Picchu in Peru, an iconic Incan citadel nestled amidst the Andes mountains, offering breathtaking views and a glimpse into history's mysteries. Unforgettable adventures await at this UNESCO World Heritage site and one of the New Seven Wonders of the World.</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+  <div class="box">
+    <img src="amaging place 3.jpg" alt="">
+    <div class="content">
+      <h3>Switzerland</h3>
+      <p>a heavenly place for a vacation of all kinds. Be it an ultra-romantic honeymoon or a fun-loaded family vacation to unwind the childhood Bollywood fantasies; Switzerland is always a stunner. From buzzing cities like Zurich and Lucerne to scenic heavens; Switzerland boasts of charm everywhere.Try chocolates, enjoy train rides up to the peak, explore the vintage cities, indulge in skiing and snowboarding and shop like crazy and all these will make Switzerland one of the best names in the list of places to visit in the World.</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+  <div class="box">
+    <img src="amaging place 4.jpg" alt="">
+    <div class="content">
+      <h3>London</h3>
+      <p>London! The name says it all and we don't need to tell you why it is one of the must-see places in the World. This grand city has marvellous palaces, museums, iconic bridges and towers, amusements, shopping streets, cafes and cathedrals that make the city spectacular and majestic. Housing the most celebrated Royal family of the world, London sparkles with heritage and grandeur throughout the year.</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+  <div class="box">
+    <img src="amaging place 5.jpg" alt="">
+    <div class="content">
+      <h3>south islands</h3>
+      <p>No one would deny the attractive charm of South Island. With sprawling mountains valleys, lakes, bio reserves, and forests and gorgeous cities; South Island assures a peaceful, delightful and rejuvenating holiday to all. One can enjoy the jaw dropping landscapes, wildlife, adventure activities, and island hopping</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+  <div class="box">
+    <img src="amaging place 6.jpg" alt="">
+    <div class="content">
+      <h3>Singapore</h3>
+      <p>If you are a travel pro and dream to explore all the best places to visit in the World, Singapore should be on your cards. Unabashedly the most beautiful country in the World, Singapore boasts of its gorgeous skyscrapers and streets, amusement parks, museums, cafes and restaurants by the bay and adventure sports. Singapore is surrounded by a few scenic islands which make up for perfect day trips</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+  <div class="box">
+    <img src="amaging place 7.jpeg" alt="">
+    <div class="content">
+      <h3>Sydney</h3>
+      <p>Sydney is beautiful. Sydney has everything beautiful, charming and alluring and it has all the right reasons to get included in the list of amazing places to visit in the World. From beautiful gardens, beaches, parks, and museums to adventure sports, cruises, shopping hubs, and nightlife; Sydney leaves no stone unturned to delight everyone to pays a visit to this beautiful city down under.</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+  <div class="box">
+    <img src="amaging place 8.jpg" alt="">
+    <div class="content">
+      <h3>New York</h3>
+      <p>As one of the most stunning First World countries of the world; New York displays the best of contemporary structures, innovations, urbanisation, and recreation. From tallest buildings to surreal museums, from best of Micheline Star rated restaurants to buzzing shopping streets; New York is a living dream for people of all kinds.</p>
+      <a href="#" class="btn">see more</a>
+    </div>
+  </div>
+
+</section>
+<!-- gallery section ends-->
+
+<!-- review section starts-->
+
+<section class="review" id="review">
+  <h1 class="heading">
+    <span>r</span>
+    <span>e</span>
+    <span>v</span>
+    <span>i</span>
+    <span>e</span>
+    <span>w</span>
+  </h1>
+
+  <div class="review-slider">
+    
+      <div class="swiper-slider">
+        <div class="box">
+          <img src="r1.jpg" alt="">
+          <h3>sharun kanishetty</h3>
+          <p>"Using this tourism website made my trip planning a breeze! The user-friendly interface and comprehensive search options helped me find the perfect destinations and accommodations within my budget."</p>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+           </div>
+        </div>
+      </div>
+      <div class="swiper-slider">
+        <div class="box">
+          <img src="r2.jpg" alt="">
+          <h3>vivek</h3>
+          <p>"I love how this website offers a wide range of travel deals and discounts. It saved me a ton of money on flights and hotels, allowing me to splurge on unforgettable experiences during my vacation."</p>
+            <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+           </div>
+        </div>
+      </div>
+      <div class="swiper-slider">
+        <div class="box">
+          <img src="r3.jpg" alt="">
+          <h3>sathwik</h3>
+          <p>"The descriptions and photos of destinations on this website were so captivating that I felt like I was already there! It truly inspired me to explore new places and create lasting memories"</p>
+            <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+           </div>
+        </div>
+      </div>
+      <div class="swiper-slider">
+        <div class="box">
+          <img src="r4.jpg" alt="">
+          <h3>abhiram</h3>
+          <p>"As a solo traveler, safety is paramount for me. This website's safety guide and travel tips provided valuable insights, making me feel more confident and secure throughout my journey."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+           </div>
+        </div>
+      </div>
+      <div class="swiper-slider">
+        <div class="box">
+          <img src="r5.jpg" alt="">
+          <h3>preetam</h3>
+          <p> "Highly recommend this tourism website for its excellent customer service. The support team was prompt in responding to my inquiries and helped me tailor my travel plans to perfection."</p>
+            <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+           </div>
+        </div>
+      </div>
+    <div class="swiper-slider">
+        <div class="box">
+          <img src="r6.jpg" alt="">
+          <h3>sriram</h3>
+          <p> "Absolutely loved my experience! The tour guides were knowledgeable and friendly. The beaches were stunning, and I had a blast trying out water sports. Can't wait to book my next adventure with this travel agency!"</p>
+            <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+           </div>
+        </div>
+      </div>
+    </div>
+  
+
+</section>
+
+<!-- review section ends-->
+
+<!--contact section starts-->
+<section class="contact" id="contact">
+  <h1 class="heading">
+  <span>C</span>
+  <span>O</span>
+  <span>N</span>
+  <span>T</span>
+  <span>A</span>
+  <span>C</span>
+  <span>T</span>
+</h1>
+<div class="contact-details">
+<p><i class="fas fa-envelope"></i> Email: <a href=""><i>packyourbags2023@gmail.com</i></a></p>
+<p><i class="fas fa-phone"></i> Phone: +91-987-654-3210</p>
+</div>
+</section>
+<!--contact section ends -->    
+
+<script src="project.js"></script>
+</body>
+</html>
